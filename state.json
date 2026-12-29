@@ -1,0 +1,13 @@
+{
+  "project": "catraca",
+  "updated_at": "2026-12-29T00:00:00-03:00",
+  "features": [
+    { "id": "F1-eventos", "name": "Eventos", "status": "not_started", "latest_report": null },
+    { "id": "F2-ingressos-vagas", "name": "Ingressos & Vagas", "status": "not_started", "latest_report": null },
+    { "id": "F3-gateway", "name": "Gateway", "status": "not_started", "latest_report": null },
+    { "id": "F4-contas-acesso", "name": "Contas & Acesso", "status": "not_started", "latest_report": null },
+    { "id": "F5-vitrine", "name": "Vitrine & Meus ingressos", "status": "not_started", "latest_report": null },
+    { "id": "F6-organizador", "name": "Organizador (gestão/check-in/painel)", "status": "not_started", "latest_report": null },
+    { "id": "F7-api-parceiros", "name": "API de parceiros", "status": "not_started", "latest_report": null }
+  ]
+}

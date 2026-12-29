@@ -1,0 +1,21 @@
+# Dependências
+node_modules/
+
+# Banco de dados local (SQLite)
+*.sqlite
+*.sqlite3
+*.db
+data/
+
+# Logs e temporários
+*.log
+*.tmp
+.DS_Store
+
+# Variáveis de ambiente (nenhum segredo real no projeto, mas por higiene)
+.env
+.env.*
+
+# Build
+dist/
+build/

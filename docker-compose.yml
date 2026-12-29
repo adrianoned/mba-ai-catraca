@@ -1,0 +1,17 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - DB_PATH=/app/data/catraca.sqlite
+      # Credenciais de DEMONSTRAÇÃO da seed (documentadas no README).
+      - SEED_ORGA_A_PASSWORD=senha-a
+      - SEED_ORGA_B_PASSWORD=senha-b
+      - SEED_PARTICIPANT_PASSWORD=senha-p
+    volumes:
+      - catraca-data:/app/data
+
+volumes:
+  catraca-data:
