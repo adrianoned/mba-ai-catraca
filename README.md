@@ -72,7 +72,13 @@ Wave 2 (F2):
 |----|---------|--------|--------|
 | [#3](https://github.com/adrianoned/mba-ai-catraca/pull/3) | F2 — Ingressos & Vagas | `feature/F2-ingressos-vagas` | MERGED |
 
-Waves seguintes (F3+F5; F6+F7) serão listadas aqui conforme forem entregues.
+Wave 3 (F3 + F5):
+
+| PR | Feature | Branch | Status |
+|----|---------|--------|--------|
+| [#4](https://github.com/adrianoned/mba-ai-catraca/pull/4) | F5 — Vitrine & Meus ingressos | `feature/F5-vitrine` | MERGED |
+
+Waves seguintes (F3; F6+F7) serão listadas aqui conforme forem entregues.
 
 ## Decisões
 
