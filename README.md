@@ -55,8 +55,17 @@ Chave da API de parceiros (cabeçalho `X-Api-Key`): **`chave-parceiro-catraca`**
 
 ### PRs da wave paralela
 
-> Preenchido ao final das waves. A wave paralela (F1 + F4, depois F3 + F5 e F6 + F7) é implementada
-> em branches separadas e integrada por PRs; os links e commits ficam aqui.
+Wave 1 (F1 + F4) — cada feature na própria branch, PRs simultâneos:
+
+| PR | Feature | Branch | Status |
+|----|---------|--------|--------|
+| [#1](https://github.com/adrianoned/mba-ai-catraca/pull/1) | F1 — Eventos | `feature/F1-eventos` | MERGED |
+| [#2](https://github.com/adrianoned/mba-ai-catraca/pull/2) | F4 — Contas & Acesso | `feature/F4-contas-acesso` | MERGED |
+
+Prova da concorrência (primeiro commit de cada PR anterior ao último commit do outro): o commit
+inicial de F1 (`6af7a7f`) é anterior ao último de F4 (`4edde6b`), e o inicial de F4 (`f54244d`) é
+anterior ao último de F1 (`2e108cd`). Waves seguintes (F2; F3+F5; F6+F7) serão listadas aqui conforme
+forem entregues.
 
 ## Decisões
 
