@@ -5,6 +5,7 @@ import { createDb } from './db.js';
 import { DB_PATH } from './config.js';
 import { registerAuthRoutes } from './routes/auth.js';
 import { registerStorefrontRoutes } from './routes/storefront.js';
+import { registerPartnerRoutes } from './routes/partner.js';
 
 export function buildApp(opts = {}) {
   const db = opts.db ?? createDb(opts.dbPath ?? DB_PATH);
@@ -29,6 +30,7 @@ export function buildApp(opts = {}) {
   // As features (F1..F7) registram suas rotas aqui, nas waves.
   registerAuthRoutes(app); // F4
   registerStorefrontRoutes(app); // F5
+  registerPartnerRoutes(app); // F7
 
   return app;
 }
