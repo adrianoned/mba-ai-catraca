@@ -4,7 +4,7 @@
   "features": [
     { "id": "F1-eventos", "name": "Eventos", "status": "done", "latest_report": "features/F1-eventos/reports/eval-1.md" },
     { "id": "F2-ingressos-vagas", "name": "Ingressos & Vagas", "status": "done", "latest_report": "features/F2-ingressos-vagas/reports/eval-1.md" },
-    { "id": "F3-gateway", "name": "Gateway", "status": "not_started", "latest_report": null },
+    { "id": "F3-gateway", "name": "Gateway", "status": "done", "latest_report": "features/F3-gateway/reports/eval-1.md" },
     { "id": "F4-contas-acesso", "name": "Contas & Acesso", "status": "done", "latest_report": "features/F4-contas-acesso/reports/eval-1.md" },
     { "id": "F5-vitrine", "name": "Vitrine & Meus ingressos", "status": "done", "latest_report": "features/F5-vitrine/reports/eval-1.md" },
     { "id": "F6-organizador", "name": "Organizador (gestão/check-in/painel)", "status": "not_started", "latest_report": null },

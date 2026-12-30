@@ -77,8 +77,9 @@ Wave 3 (F3 + F5):
 | PR | Feature | Branch | Status |
 |----|---------|--------|--------|
 | [#4](https://github.com/adrianoned/mba-ai-catraca/pull/4) | F5 — Vitrine & Meus ingressos | `feature/F5-vitrine` | MERGED |
+| [#5](https://github.com/adrianoned/mba-ai-catraca/pull/5) | F3 — Gateway | `feature/F3-gateway` | MERGED |
 
-Waves seguintes (F3; F6+F7) serão listadas aqui conforme forem entregues.
+Waves seguintes (F6+F7) serão listadas aqui conforme forem entregues.
 
 ## Decisões
 
