@@ -79,7 +79,16 @@ Wave 3 (F3 + F5):
 | [#4](https://github.com/adrianoned/mba-ai-catraca/pull/4) | F5 — Vitrine & Meus ingressos | `feature/F5-vitrine` | MERGED |
 | [#5](https://github.com/adrianoned/mba-ai-catraca/pull/5) | F3 — Gateway | `feature/F3-gateway` | MERGED |
 
-Waves seguintes (F6+F7) serão listadas aqui conforme forem entregues.
+Wave 4 (F6 + F7):
+
+| PR | Feature | Branch | Status |
+|----|---------|--------|--------|
+| [#7](https://github.com/adrianoned/mba-ai-catraca/pull/7) | F6 — Organizador | `feature/F6-organizador` | MERGED |
+| [#8](https://github.com/adrianoned/mba-ai-catraca/pull/8) | F7 — API de parceiros | `feature/F7-api-parceiros` | MERGED |
+
+Prova da concorrência (primeiro commit de cada PR anterior ao último commit do outro): o commit
+inicial de F6 (`a110d4a`) é anterior ao último de F7 (`7c2f323`), e o inicial de F7 (`0db6cac`) é
+anterior ao último de F6 (`dc522f1`).
 
 ## Decisões
 
