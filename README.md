@@ -64,8 +64,15 @@ Wave 1 (F1 + F4) — cada feature na própria branch, PRs simultâneos:
 
 Prova da concorrência (primeiro commit de cada PR anterior ao último commit do outro): o commit
 inicial de F1 (`6af7a7f`) é anterior ao último de F4 (`4edde6b`), e o inicial de F4 (`f54244d`) é
-anterior ao último de F1 (`2e108cd`). Waves seguintes (F2; F3+F5; F6+F7) serão listadas aqui conforme
-forem entregues.
+anterior ao último de F1 (`2e108cd`).
+
+Wave 2 (F2):
+
+| PR | Feature | Branch | Status |
+|----|---------|--------|--------|
+| [#3](https://github.com/adrianoned/mba-ai-catraca/pull/3) | F2 — Ingressos & Vagas | `feature/F2-ingressos-vagas` | MERGED |
+
+Waves seguintes (F3+F5; F6+F7) serão listadas aqui conforme forem entregues.
 
 ## Decisões
 
